@@ -1,0 +1,210 @@
+/* ============================================
+   TOGO — Orders Page
+   ============================================ */
+
+.orders-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.orders-header h1 {
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+}
+
+.orders-toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.orders-search {
+  flex: 1;
+  min-width: 200px;
+  max-width: 320px;
+}
+
+.orders-filters {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.orders-bulk-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-5);
+  background: var(--deep-blue);
+  color: var(--white);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-4);
+  animation: slideDown var(--duration-normal) var(--ease-out);
+}
+
+.orders-bulk-bar span {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+}
+
+.orders-bulk-bar .btn {
+  background: rgba(255,255,255,0.15);
+  color: var(--white);
+  font-size: var(--text-sm);
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+}
+
+.orders-bulk-bar .btn:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.order-row {
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-out);
+}
+
+.order-row:hover td {
+  background: rgba(232, 241, 248, 0.4);
+}
+
+.order-id {
+  font-weight: var(--weight-semibold);
+  color: var(--deep-blue);
+  font-family: var(--font-primary);
+}
+
+.order-product-cell {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.order-product-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-product-name {
+  font-weight: var(--weight-medium);
+  font-size: var(--text-base);
+}
+
+.order-product-brand {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+/* ---- Order Detail Panel ---- */
+.order-detail {
+  padding: var(--space-6);
+}
+
+.order-detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--pale-blue);
+}
+
+.order-detail-id {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  color: var(--deep-blue);
+}
+
+.order-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  margin-bottom: var(--space-6);
+}
+
+.order-detail-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.order-detail-label {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  font-weight: var(--weight-medium);
+}
+
+.order-detail-value {
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
+  color: var(--text-primary);
+}
+
+.order-history {
+  margin-top: var(--space-6);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--pale-blue);
+}
+
+.order-history h4 {
+  margin-bottom: var(--space-4);
+}
+
+.order-history-item {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  position: relative;
+}
+
+.order-history-item::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 24px;
+  bottom: -12px;
+  width: 1px;
+  background: var(--pale-blue);
+}
+
+.order-history-item:last-child::before { display: none; }
+
+.order-history-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--deep-blue);
+  background: var(--white);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.order-history-content {
+  flex: 1;
+}
+
+.order-history-status {
+  font-weight: var(--weight-medium);
+  font-size: var(--text-base);
+}
+
+.order-history-time {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+}
+
+/* Order items table within detail */
+.order-items-section {
+  margin-top: var(--space-5);
+}
+
+.order-items-section h4 {
+  margin-bottom: var(--space-4);
+}

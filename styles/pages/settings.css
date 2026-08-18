@@ -1,0 +1,166 @@
+/* ============================================
+   TOGO — Settings Page
+   ============================================ */
+
+.settings-header {
+  margin-bottom: var(--space-6);
+}
+
+.settings-header h1 {
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+}
+
+.settings-header p {
+  color: var(--text-secondary);
+  margin-top: var(--space-1);
+}
+
+.settings-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: var(--space-6);
+}
+
+.settings-nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.settings-nav-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 10px var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
+  color: var(--text-secondary);
+  transition: all var(--duration-fast) var(--ease-out);
+  cursor: pointer;
+}
+
+.settings-nav-item:hover {
+  background: var(--light-blue);
+  color: var(--text-primary);
+}
+
+.settings-nav-item.active {
+  background: var(--deep-blue);
+  color: var(--white);
+}
+
+.settings-panel {
+  background: var(--white);
+  border: 1px solid var(--pale-blue);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+}
+
+.settings-section {
+  margin-bottom: var(--space-8);
+}
+
+.settings-section:last-child { margin-bottom: 0; }
+
+.settings-section h3 {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--pale-blue);
+}
+
+.settings-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  margin-bottom: var(--space-5);
+}
+
+.settings-form-row.full { grid-template-columns: 1fr; }
+
+/* Warehouse Image Upload */
+.settings-image-upload {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  margin-bottom: var(--space-6);
+}
+
+.settings-image-preview {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-lg);
+  background: var(--light-blue);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--rock-blue);
+  flex-shrink: 0;
+  border: 2px dashed var(--pale-blue);
+}
+
+.settings-image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.settings-image-info h4 {
+  font-size: var(--text-md);
+  margin-bottom: var(--space-1);
+}
+
+.settings-image-info p {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-3);
+}
+
+/* Category / Brand Management */
+.settings-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.settings-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  background: var(--cream);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--pale-blue);
+}
+
+.settings-list-item-name {
+  font-weight: var(--weight-medium);
+}
+
+.settings-list-actions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+/* Demo Data */
+.settings-demo {
+  background: var(--cream);
+  border: 1px solid var(--cream-dark);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+}
+
+.settings-demo h4 {
+  margin-bottom: var(--space-2);
+}
+
+.settings-demo p {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-4);
+}

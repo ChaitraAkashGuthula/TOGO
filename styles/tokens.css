@@ -1,0 +1,132 @@
+/* ============================================
+   TOGO Design Tokens
+   ============================================ */
+
+:root {
+  /* ---- Color Palette ---- */
+  --cream:          #FBF8F3;
+  --cream-warm:     #F5EFE6;
+  --cream-dark:     #EDE5D8;
+  --white:          #FFFFFF;
+  --white-70:       rgba(255, 255, 255, 0.70);
+  --white-50:       rgba(255, 255, 255, 0.50);
+  --white-30:       rgba(255, 255, 255, 0.30);
+  --white-15:       rgba(255, 255, 255, 0.15);
+
+  --light-blue:     #E8F1F8;
+  --pale-blue:      #D0E4F0;
+  --rock-blue:      #84B3CE;
+  --rock-blue-light:#A8CCDE;
+  --deep-blue:      #16587B;
+  --venice-blue:    #0E4460;
+  --midnight-blue:  #0A344A;
+
+  --text-primary:   #1A2B3C;
+  --text-secondary: #5A6B7C;
+  --text-tertiary:  #8A9BAC;
+  --text-on-dark:   #E8F1F8;
+  --text-on-dark-secondary: rgba(232, 241, 248, 0.65);
+
+  /* Status / Priority */
+  --urgent:         #E05252;
+  --urgent-bg:      rgba(224, 82, 82, 0.08);
+  --urgent-border:  rgba(224, 82, 82, 0.20);
+  --high:           #E89040;
+  --high-bg:        rgba(232, 144, 64, 0.08);
+  --high-border:    rgba(232, 144, 64, 0.20);
+  --normal:         #8A9BAC;
+  --normal-bg:      rgba(138, 155, 172, 0.08);
+
+  --success:        #3BAA6F;
+  --success-bg:     rgba(59, 170, 111, 0.08);
+  --success-border: rgba(59, 170, 111, 0.20);
+  --warning:        #E5A830;
+  --warning-bg:     rgba(229, 168, 48, 0.08);
+  --info:           #5B9BD5;
+  --info-bg:        rgba(91, 155, 213, 0.08);
+
+  /* ---- Gradients ---- */
+  --gradient-bg:          radial-gradient(ellipse at 20% 0%, var(--cream) 0%, var(--white) 35%, var(--light-blue) 70%, var(--pale-blue) 100%);
+  --gradient-sidebar:     linear-gradient(180deg, var(--deep-blue) 0%, var(--venice-blue) 60%, var(--midnight-blue) 100%);
+  --gradient-card-subtle: linear-gradient(135deg, rgba(255,255,255,0.85) 0%, rgba(232,241,248,0.35) 100%);
+  --gradient-blue-accent: linear-gradient(135deg, var(--deep-blue) 0%, var(--rock-blue) 100%);
+  --gradient-warm:        linear-gradient(135deg, var(--cream-warm) 0%, var(--white) 100%);
+
+  /* ---- Typography ---- */
+  --font-primary:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display:    'Outfit', 'Inter', sans-serif;
+
+  --text-xs:    0.75rem;    /* 12px */
+  --text-sm:    0.8125rem;  /* 13px */
+  --text-base:  0.875rem;   /* 14px */
+  --text-md:    0.9375rem;  /* 15px */
+  --text-lg:    1.0625rem;  /* 17px */
+  --text-xl:    1.25rem;    /* 20px */
+  --text-2xl:   1.5rem;     /* 24px */
+  --text-3xl:   1.875rem;   /* 30px */
+  --text-4xl:   2.25rem;    /* 36px */
+
+  --leading-tight:  1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  --weight-light:    300;
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* ---- Spacing ---- */
+  --space-1:  0.25rem;   /* 4px */
+  --space-2:  0.5rem;    /* 8px */
+  --space-3:  0.75rem;   /* 12px */
+  --space-4:  1rem;      /* 16px */
+  --space-5:  1.25rem;   /* 20px */
+  --space-6:  1.5rem;    /* 24px */
+  --space-8:  2rem;      /* 32px */
+  --space-10: 2.5rem;    /* 40px */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+
+  /* ---- Border Radius ---- */
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   14px;
+  --radius-xl:   18px;
+  --radius-2xl:  24px;
+  --radius-full: 9999px;
+
+  /* ---- Shadows ---- */
+  --shadow-xs:   0 1px 2px rgba(10, 52, 74, 0.04);
+  --shadow-sm:   0 1px 4px rgba(10, 52, 74, 0.06), 0 1px 2px rgba(10, 52, 74, 0.04);
+  --shadow-md:   0 4px 12px rgba(10, 52, 74, 0.07), 0 1px 4px rgba(10, 52, 74, 0.04);
+  --shadow-lg:   0 8px 24px rgba(10, 52, 74, 0.08), 0 2px 8px rgba(10, 52, 74, 0.04);
+  --shadow-xl:   0 16px 48px rgba(10, 52, 74, 0.10), 0 4px 12px rgba(10, 52, 74, 0.05);
+  --shadow-glow: 0 0 20px rgba(132, 179, 206, 0.15);
+
+  /* ---- Glass ---- */
+  --glass-bg:     rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.35);
+  --glass-blur:   12px;
+
+  /* ---- Z-Index ---- */
+  --z-sidebar:    100;
+  --z-topbar:     90;
+  --z-dropdown:   200;
+  --z-modal:      300;
+  --z-toast:      400;
+  --z-tooltip:    500;
+
+  /* ---- Transitions ---- */
+  --ease-out:     cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:  cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast:   150ms;
+  --duration-normal: 250ms;
+  --duration-slow:   400ms;
+
+  /* ---- Layout ---- */
+  --sidebar-width:      260px;
+  --sidebar-collapsed:  72px;
+  --topbar-height:      68px;
+}

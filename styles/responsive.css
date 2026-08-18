@@ -1,0 +1,282 @@
+/* ============================================
+   TOGO — Responsive Design
+   ============================================ */
+
+/* ---- Large Desktop (1400px+) ---- */
+@media (min-width: 1400px) {
+  .app-content {
+    padding: var(--space-8) var(--space-10);
+    padding-top: calc(var(--topbar-height) + var(--space-8));
+  }
+}
+
+/* ---- Laptop / Small Desktop ---- */
+@media (max-width: 1200px) {
+  .kpi-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .overview-bottom-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .overview-bottom-row > :last-child {
+    grid-column: 1 / -1;
+  }
+
+  .reports-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .report-analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---- Tablet ---- */
+@media (max-width: 1024px) {
+  :root {
+    --sidebar-width: 0px;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+    width: 280px;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-overlay.active {
+    display: block;
+  }
+
+  .sidebar-toggle {
+    display: flex;
+  }
+
+  .topbar {
+    left: 0;
+  }
+
+  .app-main {
+    margin-left: 0;
+  }
+
+  .overview-alerts-row {
+    grid-template-columns: 1fr;
+  }
+
+  .overview-charts-row {
+    grid-template-columns: 1fr;
+  }
+
+  .reports-charts {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: var(--space-2);
+  }
+
+  .settings-nav-item {
+    white-space: nowrap;
+  }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 768px) {
+  .app-content {
+    padding: var(--space-4);
+    padding-top: calc(var(--topbar-height) + var(--space-4));
+  }
+
+  .topbar {
+    padding: 0 var(--space-4);
+  }
+
+  .topbar-admin-info {
+    display: none;
+  }
+
+  .topbar-search {
+    max-width: none;
+  }
+
+  .kpi-row {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+  }
+
+  .kpi-card {
+    padding: var(--space-4);
+  }
+
+  .kpi-card-value {
+    font-size: var(--text-2xl);
+  }
+
+  .overview-bottom-row {
+    grid-template-columns: 1fr;
+  }
+
+  .overview-welcome h1 {
+    font-size: var(--text-xl);
+  }
+
+  /* Orders */
+  .orders-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .orders-search {
+    max-width: none;
+  }
+
+  .orders-filters {
+    overflow-x: auto;
+    padding-bottom: var(--space-2);
+  }
+
+  .order-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Stock */
+  .stock-categories {
+    grid-template-columns: 1fr;
+  }
+
+  .stock-products {
+    grid-template-columns: 1fr;
+  }
+
+  /* Reports */
+  .reports-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Modals */
+  .modal {
+    margin: var(--space-4);
+    max-height: 85vh;
+  }
+
+  /* Assistant */
+  .assistant-container {
+    height: calc(100vh - var(--topbar-height) - var(--space-8));
+  }
+
+  .assistant-suggestions {
+    gap: var(--space-1);
+  }
+
+  .assistant-suggestion {
+    font-size: var(--text-xs);
+    padding: 6px 12px;
+  }
+
+  .message {
+    max-width: 92%;
+  }
+
+  /* Table responsive */
+  .table-container {
+    border-radius: var(--radius-md);
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 12px;
+    font-size: var(--text-sm);
+  }
+}
+
+/* ---- Small Mobile ---- */
+@media (max-width: 480px) {
+  .kpi-row {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar-search .input {
+    font-size: var(--text-sm);
+  }
+
+  .overview-welcome h1 {
+    font-size: var(--text-lg);
+  }
+
+  .card {
+    padding: var(--space-4);
+  }
+
+  .needs-attention,
+  .urgent-orders {
+    padding: var(--space-4);
+  }
+
+  .chart-card {
+    padding: var(--space-4);
+  }
+
+  .btn {
+    padding: 8px 16px;
+    font-size: var(--text-sm);
+  }
+
+  .assistant-input-area {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .toast {
+    max-width: calc(100vw - var(--space-8));
+  }
+
+  .toast-container {
+    left: var(--space-4);
+    right: var(--space-4);
+  }
+}
+
+/* ---- Print ---- */
+@media print {
+  .sidebar,
+  .topbar,
+  .sidebar-toggle,
+  .btn,
+  .assistant-input-area {
+    display: none !important;
+  }
+
+  .app-main {
+    margin-left: 0;
+  }
+
+  .app-content {
+    padding: 0;
+    padding-top: 0;
+  }
+
+  body {
+    background: white;
+  }
+
+  .card,
+  .chart-card {
+    box-shadow: none;
+    border: 1px solid #ddd;
+    backdrop-filter: none;
+  }
+}
