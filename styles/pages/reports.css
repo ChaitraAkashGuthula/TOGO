@@ -1,0 +1,162 @@
+/* ============================================
+   TOGO — Reports Page
+   ============================================ */
+
+.reports-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.reports-header h1 {
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+}
+
+.reports-period-tabs {
+  display: flex;
+  gap: var(--space-1);
+  background: var(--light-blue);
+  border-radius: var(--radius-md);
+  padding: 3px;
+}
+
+.reports-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-5);
+  margin-bottom: var(--space-6);
+}
+
+.report-summary-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  backdrop-filter: blur(var(--glass-blur));
+}
+
+.report-summary-label {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.report-summary-value {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+}
+
+.report-summary-change {
+  font-size: var(--text-sm);
+  margin-top: var(--space-1);
+}
+.report-summary-change.positive { color: var(--success); }
+.report-summary-change.negative { color: var(--urgent); }
+
+.reports-charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+.report-chart-card {
+  background: var(--white);
+  border: 1px solid var(--pale-blue);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-xs);
+}
+
+.report-chart-title {
+  font-size: var(--text-md);
+  font-weight: var(--weight-semibold);
+  margin-bottom: var(--space-5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Brand / Category Analytics */
+.report-analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.analytics-card {
+  background: var(--white);
+  border: 1px solid var(--pale-blue);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+.analytics-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.analytics-list-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+}
+
+.analytics-list-item-name {
+  flex: 1;
+  font-weight: var(--weight-medium);
+}
+
+.analytics-list-item-bar {
+  width: 100px;
+  height: 6px;
+  background: var(--light-blue);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.analytics-list-item-bar-fill {
+  height: 100%;
+  background: var(--gradient-blue-accent);
+  border-radius: var(--radius-full);
+}
+
+.analytics-list-item-value {
+  font-weight: var(--weight-semibold);
+  min-width: 50px;
+  text-align: right;
+  font-size: var(--text-sm);
+}
+
+/* Donut chart */
+.donut-chart {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto;
+}
+
+.donut-center-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.donut-center-value {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+}
+
+.donut-center-text {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
